@@ -1,0 +1,14 @@
+C:\Users\Mouha\OneDrive\Desktop\examen C#\examenCS\obj\Debug\net10.0\examenCS.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Mouha\OneDrive\Desktop\examen C#\examenCS\obj\Debug\net10.0\examenCS.AssemblyInfoInputs.cache
+C:\Users\Mouha\OneDrive\Desktop\examen C#\examenCS\obj\Debug\net10.0\examenCS.AssemblyInfo.cs
+C:\Users\Mouha\OneDrive\Desktop\examen C#\examenCS\obj\Debug\net10.0\examenCS.csproj.CoreCompileInputs.cache
+C:\Users\Mouha\OneDrive\Desktop\examen C#\examenCS\bin\Debug\net10.0\examenCS.exe
+C:\Users\Mouha\OneDrive\Desktop\examen C#\examenCS\bin\Debug\net10.0\examenCS.deps.json
+C:\Users\Mouha\OneDrive\Desktop\examen C#\examenCS\bin\Debug\net10.0\examenCS.runtimeconfig.json
+C:\Users\Mouha\OneDrive\Desktop\examen C#\examenCS\bin\Debug\net10.0\examenCS.dll
+C:\Users\Mouha\OneDrive\Desktop\examen C#\examenCS\bin\Debug\net10.0\examenCS.pdb
+C:\Users\Mouha\OneDrive\Desktop\examen C#\examenCS\obj\Debug\net10.0\examenCS.dll
+C:\Users\Mouha\OneDrive\Desktop\examen C#\examenCS\obj\Debug\net10.0\refint\examenCS.dll
+C:\Users\Mouha\OneDrive\Desktop\examen C#\examenCS\obj\Debug\net10.0\examenCS.pdb
+C:\Users\Mouha\OneDrive\Desktop\examen C#\examenCS\obj\Debug\net10.0\examenCS.genruntimeconfig.cache
+C:\Users\Mouha\OneDrive\Desktop\examen C#\examenCS\obj\Debug\net10.0\ref\examenCS.dll
